@@ -1,0 +1,25 @@
+/* Bloomroof — page chrome around the canvas. The game itself is canvas-drawn. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #1d2b1a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.stage { text-align: center; padding: 12px; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  background: #aee3f5;
+}
+.help {
+  color: #cfe8c9;
+  font-size: 13px;
+  margin: 10px 0 0;
+}
